@@ -11,7 +11,7 @@ Pour faire communiquer ensemble deux machines, il faut une liaison filaire ou he
 
 Une liaison peut être **filaire**, un câble par exemple, ou **hertzienne**, une onde radio. Le débit (le poids d'un fichier divisé par le temps de transfert) et la portée d’une liaison sont limités par la technologie employée.
 
-![internet](https://nsinfo.yo.fr/images/cablesousmarins.jpg)
+![internet](Images/Reseau.jpg)
 
 Carte mondiale des câbles sous-marins
 
@@ -26,6 +26,9 @@ Attention traceroute part des Etats-Unis il faudra donc rajouter le chemin passa
 
 </div>
 
+
+![cable](Images/cable-sous_marin.png)
+
 Les liaisons **filaires**:
 
 - **la fibre optique**
@@ -39,11 +42,9 @@ Les liaisons **hertziennes**:
 - **5g, 4g, 3g, ..** .Les normes de téléphonie mobile permettent de connecter les téléphones à internet à haut débit depuis la troisième génération (3G) jusqu’aux suivantes.
 - Les liaisons **satellites** situés en orbite géostationnaire permettent les connexions à longue distance.
 
-![internet](https://nsinfo.yo.fr/images/rj45.jpg)
+![internet](Images/RJ45.jpg)
 
-![internet](https://nsinfo.yo.fr/images/4gicon.png)
-
-Illustrations
+![internet](Images/4gicon.png)
 
 ![wifi-logo.png](Internet%20et%20les%20r%C3%A9seaux%20physiques/wifi-logo.png)
 
