@@ -20,7 +20,7 @@ Carte mondiale des câbles sous-marins
 
 ### **Exercice 1 :**
 
-A l'aide du site interactif [Submarine cable](https://www.submarinecablemap.com/), et [traceroute online](https://traceroute-online.com/) proposer un chemin possible pour une requête du lycée Stanislas au site “presidence.gov.mg” situé à Madagascar.
+A l'aide du site interactif [Submarine cable](https://www.submarinecablemap.com/), et [traceroute online](https://traceroute-online.com/) proposer un chemin possible pour une requête du lycée Jules Mousseron au site “presidence.gov.mg” situé à Madagascar.
 
 Attention traceroute part des Etats-Unis il faudra donc rajouter le chemin passant par la france également. 
 
