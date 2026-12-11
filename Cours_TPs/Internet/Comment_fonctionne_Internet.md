@@ -66,7 +66,7 @@ b. Relever l'adresse IP publique affichée.
 5) Comparez votre adresse IP publique avec celle d'un camarade.  
 6) Comment expliquer que plusieurs ordinateurs puissent utiliser la même adresse IP publique ?  
 
- <div class="methode" markdown="1">
+ <div class="attention" markdown="1">
 
 ### **À retenir**
 
