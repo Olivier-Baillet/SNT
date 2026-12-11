@@ -1,11 +1,9 @@
 <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
 <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-<link rel="stylesheet" href="../../../css/bordure.css">
+<link rel="stylesheet" href="../../css/bordure.css">
 
 
 # TP SNT – Comment fonctionne Internet ?
-
-**Durée : 1 h 20**
 
 **Thème : Internet – Protocoles TCP/IP, adressage et routage**
 
