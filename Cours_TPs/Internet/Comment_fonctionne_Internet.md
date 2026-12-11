@@ -59,9 +59,9 @@ b. Relever l'adresse IP publique affichée.
 
 **Questions :**
 
-4) Votre adresse IP publique est-elle identique à votre adresse IP locale ?
-5) Comparez votre adresse IP publique avec celle d'un camarade.
-6) Comment expliquer que plusieurs ordinateurs puissent utiliser la même adresse IP publique ?
+4) Votre adresse IP publique est-elle identique à votre adresse IP locale ?  
+5) Comparez votre adresse IP publique avec celle d'un camarade.  
+6) Comment expliquer que plusieurs ordinateurs puissent utiliser la même adresse IP publique ?  
 
  <div class="attention " markdown="1">
 
@@ -97,9 +97,9 @@ nslookup google.com
 
 ### Questions
 
-7. Quelle adresse IP est associée à `wikipedia.org` ?
-8. Quelle adresse IP est associée à `google.com` ?
-9. Pourquoi est-il plus pratique d'utiliser un nom de domaine plutôt qu'une adresse IP ?
+7) Quelle adresse IP est associée à `wikipedia.org` ?  
+8) Quelle adresse IP est associée à `google.com` ?  
+9) Pourquoi est-il plus pratique d'utiliser un nom de domaine plutôt qu'une adresse IP ?  
 
 # 3. Tester la communication avec un serveur
 
@@ -132,9 +132,9 @@ Pour chaque commande, observer :
 
 ### Questions
 
-10. Quelle adresse IP est obtenue pour chaque serveur ?
-11. Combien de paquets ont été envoyés et combien ont reçu une réponse ?
-12. Quel est le temps moyen de réponse pour chaque serveur ? Comment expliquer les différences de temps de réponse ?
+10) Quelle adresse IP est obtenue pour chaque serveur ?  
+11) Combien de paquets ont été envoyés et combien ont reçu une réponse ?  
+12) Quel est le temps moyen de réponse pour chaque serveur ? Comment expliquer les différences de temps de réponse ?
 
  <div class="attention " markdown="1">
 
@@ -168,11 +168,11 @@ Cette commande permet d'observer les différentes étapes du chemin emprunté ve
 
 ### Questions
 
-13. Quelle est l'adresse IP de destination affichée ?
-14. Combien de sauts sont nécessaires pour atteindre la destination ?
-15. Que représente chaque saut dans le résultat de la commande ?
-16. Pourquoi le paquet ne se rend-il pas directement de votre ordinateur au serveur ?
-17. Pensez-vous que tous les paquets envoyés vers un même serveur empruntent nécessairement le même chemin ?
+13) Quelle est l'adresse IP de destination affichée ?  
+14) Combien de sauts sont nécessaires pour atteindre la destination ?  
+15) Que représente chaque saut dans le résultat de la commande ?    
+16) Pourquoi le paquet ne se rend-il pas directement de votre ordinateur au serveur ?  
+17) Pensez-vous que tous les paquets envoyés vers un même serveur empruntent nécessairement le même chemin ?  
 
  <div class="attention " markdown="1">
 
@@ -201,10 +201,10 @@ d. Lancer l'envoi et observer les différentes étapes.
 
 ### **Questions :**
 
-18. Pourquoi le message est-il découpé en plusieurs paquets ?
-19. Que contient chaque paquet ?
-20. Que deviennent les données à leur arrivée sur l'ordinateur destinataire ?
-21. Pourquoi faut-il pouvoir remettre les paquets dans le bon ordre ?
+18) Pourquoi le message est-il découpé en plusieurs paquets ?  
+19) Que contient chaque paquet ?  
+20) Que deviennent les données à leur arrivée sur l'ordinateur destinataire ?  
+21) Pourquoi faut-il pouvoir remettre les paquets dans le bon ordre ?  
 
 ## 5.2. Comprendre les protocoles IP et TCP
 
@@ -212,10 +212,10 @@ Dans la simulation, observer l'encapsulation des données.
 
 ### **Questions :**
 
-22. Quelles informations sont ajoutées par le protocole IP ?
-23. Quel est le rôle de l'en-tête TCP ?
-24. Quel protocole permet d'acheminer les paquets vers leur destination ?
-25. Quel protocole permet de retrouver les données dans le bon ordre et de détecter les pertes ?
+22) Quelles informations sont ajoutées par le protocole IP ?  
+23) Quel est le rôle de l'en-tête TCP ?  
+24) Quel protocole permet d'acheminer les paquets vers leur destination ?  
+25) Quel protocole permet de retrouver les données dans le bon ordre et de détecter les pertes ?  
 
 ## 5.3. Simuler une perte de paquet
 
@@ -228,10 +228,10 @@ d. Observer le comportement du protocole TCP.
 
 ### **Questions :**
 
-26. Que se passe-t-il lorsqu'un paquet est perdu ?
-27. Comment l'émetteur peut-il savoir que les données n'ont pas été reçues correctement ?
-28. Que fait TCP pour permettre au destinataire de reconstruire le message ?
-29. Pourquoi TCP permet-il une transmission fiable même si certains paquets sont perdus ?
+26) Que se passe-t-il lorsqu'un paquet est perdu ?  
+27) Comment l'émetteur peut-il savoir que les données n'ont pas été reçues correctement ?  
+28) Que fait TCP pour permettre au destinataire de reconstruire le message ?  
+29) Pourquoi TCP permet-il une transmission fiable même si certains paquets sont perdus ?  
 
 # 6. Bilan
 
