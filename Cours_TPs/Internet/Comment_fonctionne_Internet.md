@@ -18,7 +18,11 @@
 
 ## 1.1. L'adresse IP locale
 
-Chaque équipement connecté à un réseau possède une ou plusieurs adresses IP qui permettent de l'identifier dans le contexte des échanges réseau.
+Internet est défini par le protocole IP (Internet Protocol), ensemble de normes qui permettent d’identifier et de nommer de façon uniforme tous les ordinateurs ou objets qui lui sont connectés.
+
+Lorsque vous tapez dans la barre d'adresse de votre navigateur «https://www.wikipedia.org/», votre ordinateur va chercher à entrer en communication avec un autre ordinateur se trouvant probablement à des milliers de kilomètres de chez vous. Pour pouvoir établir cette communication, il faut bien sûr que les 2 ordinateurs soient « reliés ». (en réseau >>> Internet).
+
+Afin de pouvoir s'identifier, tout ordinateur possède une adresse sur un réseau : son adresse IP.
 
 Une adresse IPv4 est composée de quatre nombres séparés par des points. Chaque nombre est compris entre 0 et 255.
 
@@ -26,22 +30,20 @@ Exemple : `192.168.1.25`
 
 **Manipulation :**
 
-1. Ouvrir l'invite de commandes Windows en recherchant `cmd` dans le menu Démarrer.
-2. Exécuter la commande suivante :
+a. Ouvrir l'invite de commandes Windows en recherchant `cmd` dans le menu Démarrer.  
+b. Exécuter la commande suivante :
 
 ```
 ipconfig
 ```
 
-1. 
-2. 
-3. Trouver la **carte réseau sans Wi-Fi** utilisée pour accéder à Internet, relever son adresse IPv4.
+c. Trouver la **carte réseau sans Wi-Fi** utilisée pour accéder à Internet, relever son adresse IPv4.
 
 **Questions :**
 
 1. Quelle est l'adresse IPv4 de votre ordinateur ?
 2. Comparez votre adresse avec celle d'un camarade. Sont-elles identiques ?
-3. Plusieurs ordinateurs possèdent une adresse IP commençant par `192.168`. Avez-vous une idée, de ce qu’on peut en déduire sur le type de réseau auquel ils sont connectés ? 
+3. Plusieurs ordinateurs possèdent une adresse IP commençant par `192.168`. Avez-vous une idée, de ce que ça peut signifier ? 
 
 ## 1.2. L'adresse IP publique
 
@@ -49,14 +51,14 @@ L'adresse IP locale permet d'identifier un équipement au sein de son réseau lo
 
 **Manipulation :**
 
-1. Ouvrir le site [WhatIsMyIP](https://www.whatismyip.com/).
-2. Relever l'adresse IP publique affichée.
+a. Ouvrir le site [WhatIsMyIP](https://www.whatismyip.com/).  
+b. Relever l'adresse IP publique affichée.
 
 **Questions :**
 
-1. Votre adresse IP publique est-elle identique à votre adresse IP locale ?
-2. Comparez votre adresse IP publique avec celle d'un camarade.
-3. Comment expliquer que plusieurs ordinateurs puissent utiliser la même adresse IP publique ?
+4. Votre adresse IP publique est-elle identique à votre adresse IP locale ?
+5. Comparez votre adresse IP publique avec celle d'un camarade.
+6. Comment expliquer que plusieurs ordinateurs puissent utiliser la même adresse IP publique ?
 
 <aside>
 
@@ -92,10 +94,9 @@ nslookup google.com
 
 ### Questions
 
-1. Quelle adresse IP est associée à `wikipedia.org` ?
-2. Quelle adresse IP est associée à `google.com` ?
-3. Quel est le rôle du DNS ?
-4. Pourquoi est-il plus pratique d'utiliser un nom de domaine plutôt qu'une adresse IP ?
+7. Quelle adresse IP est associée à `wikipedia.org` ?
+8. Quelle adresse IP est associée à `google.com` ?
+9. Pourquoi est-il plus pratique d'utiliser un nom de domaine plutôt qu'une adresse IP ?
 
 # 3. Tester la communication avec un serveur
 
@@ -128,12 +129,9 @@ Pour chaque commande, observer :
 
 ### Questions
 
-1. Quelle adresse IP est obtenue pour chaque serveur ?
-2. Combien de paquets ont été envoyés et combien ont reçu une réponse ?
-3. Quel est le temps moyen de réponse pour chaque serveur ?
-4. Quel serveur répond le plus rapidement ?
-5. Comment expliquer les différences de temps de réponse ?
-6. Si un serveur ne répond pas à la commande `ping`, peut-on en conclure qu'il est inaccessible depuis un navigateur ? Justifier.
+10. Quelle adresse IP est obtenue pour chaque serveur ?
+11. Combien de paquets ont été envoyés et combien ont reçu une réponse ?
+12. Quel est le temps moyen de réponse pour chaque serveur ? Comment expliquer les différences de temps de réponse ?
 
 <aside>
 
@@ -167,12 +165,11 @@ Cette commande permet d'observer les différentes étapes du chemin emprunté ve
 
 ### Questions
 
-1. Quelle est l'adresse IP de destination affichée ?
-2. Combien de sauts sont nécessaires pour atteindre la destination ?
-3. Que représente chaque saut dans le résultat de la commande ?
-4. Pourquoi le paquet ne se rend-il pas directement de votre ordinateur au serveur ?
-5. Tous les routeurs affichent-ils un temps de réponse ? Comment expliquer les éventuelles absences de réponse ?
-6. Pensez-vous que tous les paquets envoyés vers un même serveur empruntent nécessairement le même chemin ?
+13. Quelle est l'adresse IP de destination affichée ?
+14. Combien de sauts sont nécessaires pour atteindre la destination ?
+15. Que représente chaque saut dans le résultat de la commande ?
+16. Pourquoi le paquet ne se rend-il pas directement de votre ordinateur au serveur ?
+17. Pensez-vous que tous les paquets envoyés vers un même serveur empruntent nécessairement le même chemin ?
 
 <aside>
 
@@ -194,17 +191,17 @@ Lien : [Pixees – Paquets et encapsulation TCP/IP](https://pixees.fr/informatiq
 
 ### **Manipulation :**
 
-1. Ouvrir la simulation.
-2. Saisir un message de votre choix.
-3. Choisir une taille de paquet permettant de découper le message en plusieurs morceaux.
-4. Lancer l'envoi et observer les différentes étapes.
+a. Ouvrir la simulation.  
+b. Saisir un message de votre choix.  
+c. Choisir une taille de paquet permettant de découper le message en plusieurs morceaux.  
+d. Lancer l'envoi et observer les différentes étapes.
 
 ### **Questions :**
 
-1. Pourquoi le message est-il découpé en plusieurs paquets ?
-2. Que contient chaque paquet ?
-3. Que deviennent les données à leur arrivée sur l'ordinateur destinataire ?
-4. Pourquoi faut-il pouvoir remettre les paquets dans le bon ordre ?
+18. Pourquoi le message est-il découpé en plusieurs paquets ?
+19. Que contient chaque paquet ?
+20. Que deviennent les données à leur arrivée sur l'ordinateur destinataire ?
+21. Pourquoi faut-il pouvoir remettre les paquets dans le bon ordre ?
 
 ## 5.2. Comprendre les protocoles IP et TCP
 
@@ -212,26 +209,26 @@ Dans la simulation, observer l'encapsulation des données.
 
 ### **Questions :**
 
-1. Quelles informations sont ajoutées par le protocole IP ?
-2. Quel est le rôle de l'en-tête TCP ?
-3. Quel protocole permet d'acheminer les paquets vers leur destination ?
-4. Quel protocole permet de retrouver les données dans le bon ordre et de détecter les pertes ?
+22. Quelles informations sont ajoutées par le protocole IP ?
+23. Quel est le rôle de l'en-tête TCP ?
+24. Quel protocole permet d'acheminer les paquets vers leur destination ?
+25. Quel protocole permet de retrouver les données dans le bon ordre et de détecter les pertes ?
 
 ## 5.3. Simuler une perte de paquet
 
 ### **Manipulation :**
 
-1. Activer l'option permettant de simuler une perte de paquet.
-2. Lancer un nouvel envoi.
-3. Observer ce qui se passe lorsqu'un paquet est perdu.
-4. Observer le comportement du protocole TCP.
+a. Activer l'option permettant de simuler une perte de paquet.  
+b. Lancer un nouvel envoi.  
+c. Observer ce qui se passe lorsqu'un paquet est perdu.  
+d. Observer le comportement du protocole TCP.
 
 ### **Questions :**
 
-1. Que se passe-t-il lorsqu'un paquet est perdu ?
-2. Comment l'émetteur peut-il savoir que les données n'ont pas été reçues correctement ?
-3. Que fait TCP pour permettre au destinataire de reconstruire le message ?
-4. Pourquoi TCP permet-il une transmission fiable même si certains paquets sont perdus ?
+26. Que se passe-t-il lorsqu'un paquet est perdu ?
+27. Comment l'émetteur peut-il savoir que les données n'ont pas été reçues correctement ?
+28. Que fait TCP pour permettre au destinataire de reconstruire le message ?
+29. Pourquoi TCP permet-il une transmission fiable même si certains paquets sont perdus ?
 
 # 6. Bilan
 
