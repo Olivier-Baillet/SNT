@@ -31,6 +31,7 @@ Une adresse IPv4 est composée de quatre nombres séparés par des points. Chaqu
 
 Exemple : `192.168.1.25`
 
+ <div class="methode" markdown="1">
 **Manipulation :**
 
 a. Ouvrir l'invite de commandes Windows en recherchant `cmd` dans le menu Démarrer.  
@@ -41,7 +42,7 @@ ipconfig
 ```
 
 c. Trouver la **carte réseau sans Wi-Fi** utilisée pour accéder à Internet, relever son adresse IPv4.
-
+</div>
 **Questions :**
 
 1) Quelle est l'adresse IPv4 de votre ordinateur ?    
