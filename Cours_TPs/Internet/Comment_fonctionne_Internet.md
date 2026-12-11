@@ -41,7 +41,7 @@ b. Exécuter la commande suivante :
 ipconfig
 ```
 
-c. Trouver la **carte réseau sans Wi-Fi** utilisée pour accéder à Internet, relever son adresse IPv4.
+c. Trouver la **Carte Ethernet** utilisée pour accéder à Internet, relever son adresse IPv4.
 </div>
 **Questions :**
 
