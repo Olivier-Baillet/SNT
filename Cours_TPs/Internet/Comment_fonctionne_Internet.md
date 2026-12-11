@@ -44,8 +44,8 @@ c. Trouver la **carte réseau sans Wi-Fi** utilisée pour accéder à Internet, 
 
 **Questions :**
 
-1) Quelle est l'adresse IPv4 de votre ordinateur ?
-2) Comparez votre adresse avec celle d'un camarade. Sont-elles identiques ?
+1) Quelle est l'adresse IPv4 de votre ordinateur ?    
+2) Comparez votre adresse avec celle d'un camarade. Sont-elles identiques ?  
 3) Plusieurs ordinateurs possèdent une adresse IP commençant par `192.168`. Avez-vous une idée, de ce que ça peut signifier ? 
 
 ## 1.2. L'adresse IP publique
