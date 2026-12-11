@@ -1,3 +1,8 @@
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<link rel="stylesheet" href="../../../css/bordure.css">
+
+
 # TP SNT – Comment fonctionne Internet ?
 
 **Durée : 1 h 20**
@@ -60,7 +65,7 @@ b. Relever l'adresse IP publique affichée.
 5. Comparez votre adresse IP publique avec celle d'un camarade.
 6. Comment expliquer que plusieurs ordinateurs puissent utiliser la même adresse IP publique ?
 
-<aside>
+ <div class="attention " markdown="1">
 
 ### **À retenir**
 
@@ -68,7 +73,7 @@ Une adresse IP locale permet d'identifier un équipement au sein d'un réseau lo
 
 Une adresse IP publique permet d'identifier un point d'accès à Internet depuis l'extérieur du réseau.
 
-</aside>
+</div>
 
 # 2. DNS : retrouver l'adresse d'un serveur
 
@@ -133,7 +138,7 @@ Pour chaque commande, observer :
 11. Combien de paquets ont été envoyés et combien ont reçu une réponse ?
 12. Quel est le temps moyen de réponse pour chaque serveur ? Comment expliquer les différences de temps de réponse ?
 
-<aside>
+ <div class="attention " markdown="1">
 
 ### **À retenir**
 
@@ -143,7 +148,7 @@ Elle permet notamment de mesurer un temps aller-retour et d'observer si les requ
 
 Un serveur peut cependant bloquer les requêtes `ping` tout en restant accessible par d'autres moyens.
 
-</aside>
+</div>
 
 # 4. Le routage des paquets
 
@@ -171,7 +176,7 @@ Cette commande permet d'observer les différentes étapes du chemin emprunté ve
 16. Pourquoi le paquet ne se rend-il pas directement de votre ordinateur au serveur ?
 17. Pensez-vous que tous les paquets envoyés vers un même serveur empruntent nécessairement le même chemin ?
 
-<aside>
+ <div class="attention " markdown="1">
 
 ### **À retenir**
 
@@ -179,7 +184,7 @@ Un **routeur** est un équipement qui permet de relier plusieurs réseaux et d'a
 
 Le **routage** est le mécanisme qui permet aux routeurs de choisir le prochain équipement auquel transmettre un paquet.
 
-</aside>
+</div>
 
 # 5. Simulation : envoyer un message par paquets
 
