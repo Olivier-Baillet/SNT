@@ -52,10 +52,12 @@ c. Trouver la **carte réseau sans Wi-Fi** utilisée pour accéder à Internet, 
 
 L'adresse IP locale permet d'identifier un équipement au sein de son réseau local. Lorsqu'un ordinateur communique avec Internet, son réseau utilise généralement une adresse IP publique pour accéder aux services distants.
 
+ <div class="methode" markdown="1">
 **Manipulation :**
 
 a. Ouvrir le site [WhatIsMyIP](https://www.whatismyip.com/).  
 b. Relever l'adresse IP publique affichée.
+</div>
 
 **Questions :**
 
@@ -63,7 +65,7 @@ b. Relever l'adresse IP publique affichée.
 5) Comparez votre adresse IP publique avec celle d'un camarade.  
 6) Comment expliquer que plusieurs ordinateurs puissent utiliser la même adresse IP publique ?  
 
- <div class="attention " markdown="1">
+ <div class="methode" markdown="1">
 
 ### **À retenir**
 
@@ -81,6 +83,7 @@ Les ordinateurs communiquent grâce aux adresses IP. Il faut donc pouvoir retrou
 
 Le **DNS (Domain Name System)** est un système qui permet notamment d'associer des noms de domaine à des adresses IP.
 
+ <div class="methode" markdown="1">
 ### Manipulation
 
 Dans l'invite de commandes, exécuter :
@@ -94,6 +97,7 @@ Puis :
 ```
 nslookup google.com
 ```
+</div>
 
 ### Questions
 
@@ -107,6 +111,7 @@ La commande `ping` permet d'envoyer des messages de test à une machine distante
 
 Ce temps est appelé **temps de latence** ou temps aller-retour. Il est généralement mesuré en millisecondes (ms).
 
+ <div class="methode" markdown="1">
 ### Manipulation
 
 Exécuter les commandes suivantes :
@@ -129,6 +134,7 @@ Pour chaque commande, observer :
 - Le nombre de paquets envoyés.
 - Le nombre de réponses reçues.
 - Le temps moyen de réponse.
+</div>
 
 ### Questions
 
@@ -155,7 +161,7 @@ Internet est constitué de nombreux réseaux interconnectés.
 Les machines ne sont pas directement reliées les unes aux autres. Les paquets de données traversent différents équipements appelés **routeurs**.
 
 Chaque routeur reçoit un paquet et choisit vers quel équipement le transmettre pour le rapprocher de sa destination.
-
+ <div class="methode" markdown="1">
 ### Manipulation
 
 Dans l'invite de commandes, exécuter :
@@ -165,6 +171,7 @@ tracert pixees.fr
 ```
 
 Cette commande permet d'observer les différentes étapes du chemin emprunté vers le serveur.
+</div>
 
 ### Questions
 
@@ -191,13 +198,14 @@ Nous allons utiliser une simulation pour comprendre comment les informations cir
 Lien : [Pixees – Paquets et encapsulation TCP/IP](https://pixees.fr/informatiquelycee/outils_snt/paquets/)
 
 ## 5.1. Découper un message
-
+ <div class="methode" markdown="1">
 ### **Manipulation :**
 
 a. Ouvrir la simulation.  
 b. Saisir un message de votre choix.  
 c. Choisir une taille de paquet permettant de découper le message en plusieurs morceaux.  
 d. Lancer l'envoi et observer les différentes étapes.
+</div>
 
 ### **Questions :**
 
@@ -218,13 +226,14 @@ Dans la simulation, observer l'encapsulation des données.
 25) Quel protocole permet de retrouver les données dans le bon ordre et de détecter les pertes ?  
 
 ## 5.3. Simuler une perte de paquet
-
+ <div class="methode" markdown="1">
 ### **Manipulation :**
 
 a. Activer l'option permettant de simuler une perte de paquet.  
 b. Lancer un nouvel envoi.  
 c. Observer ce qui se passe lorsqu'un paquet est perdu.  
 d. Observer le comportement du protocole TCP.
+</div>
 
 ### **Questions :**
 
