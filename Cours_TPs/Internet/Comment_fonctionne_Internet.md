@@ -136,14 +136,46 @@ Pour chaque commande, observer :
 - Le nombre de réponses reçues.
 - Le temps moyen de réponse.
 </div>
-| Serveur | Adresse IP obtenue | Paquets envoyés | Réponses reçues | Temps moyen de réponse (ms) |
-|---------|-------------------|----------------|-----------------|----------------------------|
-| wikipedia.org | | | | |
-| google.com | | | | |
-| pixees.fr | | | | |
+
+
+<table>
+  <thead>
+    <tr>
+      <th>Serveur</th>
+      <th>Adresse IP obtenue</th>
+      <th>Paquets envoyés</th>
+      <th>Réponses reçues</th>
+      <th>Temps moyen de réponse (ms)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>wikipedia.org</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>google.com</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>pixees.fr</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
 
 ### Question
-Comment expliquer les différences de temps de réponse entre les trois serveurs ? Quels facteurs peuvent influencer le temps nécessaire pour obtenir une réponse d'un serveur distant ?
+10) Comment expliquer les différences de temps de réponse entre les trois serveurs ? Quels facteurs peuvent influencer le temps nécessaire pour obtenir une réponse d'un serveur distant ?
 
 
  <div class="attention " markdown="1">
@@ -179,11 +211,11 @@ Cette commande permet d'observer les différentes étapes du chemin emprunté ve
 
 ### Questions
 
-13) Quelle est l'adresse IP de destination affichée ?  
-14) Combien de sauts sont nécessaires pour atteindre la destination ?  
-15) Que représente chaque saut dans le résultat de la commande ?    
-16) Pourquoi le paquet ne se rend-il pas directement de votre ordinateur au serveur ?  
-17) Pensez-vous que tous les paquets envoyés vers un même serveur empruntent nécessairement le même chemin ?  
+11) Quelle est l'adresse IP de destination affichée ?  
+12) Combien de sauts sont nécessaires pour atteindre la destination ?  
+13) Que représente chaque saut dans le résultat de la commande ?    
+14) Pourquoi le paquet ne se rend-il pas directement de votre ordinateur au serveur ?  
+15) Pensez-vous que tous les paquets envoyés vers un même serveur empruntent nécessairement le même chemin ?  
 
  <div class="attention " markdown="1">
 
