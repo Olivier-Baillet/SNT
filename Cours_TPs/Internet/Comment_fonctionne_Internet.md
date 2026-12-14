@@ -136,12 +136,15 @@ Pour chaque commande, observer :
 - Le nombre de réponses reçues.
 - Le temps moyen de réponse.
 </div>
+| Serveur | Adresse IP obtenue | Paquets envoyés | Réponses reçues | Temps moyen de réponse (ms) |
+|---------|-------------------|----------------|-----------------|----------------------------|
+| wikipedia.org | | | | |
+| google.com | | | | |
+| pixees.fr | | | | |
 
-### Questions
+### Question
+Comment expliquer les différences de temps de réponse entre les trois serveurs ? Quels facteurs peuvent influencer le temps nécessaire pour obtenir une réponse d'un serveur distant ?
 
-10) Quelle adresse IP est obtenue pour chaque serveur ?  
-11) Combien de paquets ont été envoyés et combien ont reçu une réponse ?  
-12) Quel est le temps moyen de réponse pour chaque serveur ? Comment expliquer les différences de temps de réponse ?
 
  <div class="attention " markdown="1">
 
