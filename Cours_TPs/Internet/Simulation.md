@@ -22,10 +22,10 @@ d. Lancer l'envoi et observer les différentes étapes.
 
 ### **Questions :**
 
-18) Pourquoi le message est-il découpé en plusieurs paquets ?  
-19) Que contient chaque paquet ?  
-20) Que deviennent les données à leur arrivée sur l'ordinateur destinataire ?  
-21) Pourquoi faut-il pouvoir remettre les paquets dans le bon ordre ?  
+1) Pourquoi le message est-il découpé en plusieurs paquets ?  
+2) Que contient chaque paquet ?  
+3) Que deviennent les données à leur arrivée sur l'ordinateur destinataire ?  
+4) Pourquoi faut-il pouvoir remettre les paquets dans le bon ordre ?  
 
 ## 5.2. Comprendre les protocoles IP et TCP
 
@@ -33,10 +33,10 @@ Dans la simulation, observer l'encapsulation des données.
 
 ### **Questions :**
 
-22) Quelles informations sont ajoutées par le protocole IP ?  
-23) Quel est le rôle de l'en-tête TCP ?  
-24) Quel protocole permet d'acheminer les paquets vers leur destination ?  
-25) Quel protocole permet de retrouver les données dans le bon ordre et de détecter les pertes ?  
+5) Quelles informations sont ajoutées par le protocole IP ?  
+6) Quel est le rôle de l'en-tête TCP ?  
+7) Quel protocole permet d'acheminer les paquets vers leur destination ?  
+8) Quel protocole permet de retrouver les données dans le bon ordre et de détecter les pertes ?  
 
 ## 5.3. Simuler une perte de paquet
  <div class="methode" markdown="1">
@@ -50,10 +50,10 @@ d. Observer le comportement du protocole TCP.
 
 ### **Questions :**
 
-26) Que se passe-t-il lorsqu'un paquet est perdu ?  
-27) Comment l'émetteur peut-il savoir que les données n'ont pas été reçues correctement ?  
-28) Que fait TCP pour permettre au destinataire de reconstruire le message ?  
-29) Pourquoi TCP permet-il une transmission fiable même si certains paquets sont perdus ?  
+9) Que se passe-t-il lorsqu'un paquet est perdu ?  
+10) Comment l'émetteur peut-il savoir que les données n'ont pas été reçues correctement ?  
+11) Que fait TCP pour permettre au destinataire de reconstruire le message ?  
+12) Pourquoi TCP permet-il une transmission fiable même si certains paquets sont perdus ?  
 
 
 ### **Question finale :**
