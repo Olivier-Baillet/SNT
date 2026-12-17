@@ -86,7 +86,7 @@ Pour modifier votre réseau, revenez toujours en mode conception. Pour tester un
 3. Dans la liste des équipements, sélectionnez un ordinateur et placez-le dans la zone de travail. Répétez cette opération pour obtenir quatre ordinateurs.
 4. Ajoutez un switch au centre.
 5. Sélectionnez l'outil **Câble** (ou câble de connexion). Cliquez d'abord sur un ordinateur, puis sur le switch pour les relier. Recommencez pour les trois autres ordinateurs.
-<\div>
+</div>
 
 ![Réseau local : quatre ordinateurs reliés à un switch](Images/01-reseau-local.png)
 
