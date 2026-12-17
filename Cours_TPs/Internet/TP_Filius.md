@@ -112,7 +112,7 @@ En mode conception :
 
 Votre réseau doit ressembler au schéma suivant :
 
-![Réseau local : quatre ordinateurs reliés à un switch](images/01-reseau-local.png)
+![Réseau local : quatre ordinateurs reliés à un switch](Images/01-reseau-local.png)
 
 ### Étape 2 — Configurer les adresses IP
 
@@ -194,7 +194,7 @@ Créez une nouvelle simulation.
 3. Ajoutez un routeur possédant trois interfaces réseau. Si nécessaire, utilisez **Gérer les connexions** pour ajouter une interface.
 4. Reliez chaque switch à une interface différente du routeur.
 
-![Trois réseaux locaux de deux machines reliés à un même routeur](images/02-trois-reseaux.png)
+![Trois réseaux locaux de deux machines reliés à un même routeur](Images/02-trois-reseaux.png)
 
 ### Étape 2 — Configurer les machines et le routeur
 
@@ -245,7 +245,7 @@ Pour communiquer avec les machines d'un autre réseau, un ordinateur doit savoir
 
 Repassez en mode conception et renseignez le champ « Passerelle » (ou « Gateway ») de chaque ordinateur en utilisant l'adresse de l'interface du routeur appartenant à son réseau (voir le tableau de la Q5).
 
-![Exemple de configuration de la passerelle d'une machine du réseau 2](images/03-passerelle.png)
+![Exemple de configuration de la passerelle d'une machine du réseau 2](Images/03-passerelle.png)
 
 **Q7.** Quelle adresse devez-vous indiquer comme passerelle de M6 ? Expliquez pourquoi vous ne devez pas utiliser celle du réseau 1.
 
@@ -312,7 +312,7 @@ Nous allons interrompre la connexion entre deux routeurs : **F et E**.
 
 Avant de réaliser cette manipulation, observez le schéma de principe suivant. Il s'agit d'un exemple indépendant, et non du réseau que vous venez d'ouvrir.
 
-![Exemple de trajet alternatif entre les routeurs après la panne d'une liaison](images/04-routage-panne.png)
+![Exemple de trajet alternatif entre les routeurs après la panne d'une liaison](Images/04-routage-panne.png)
 
 **Q12.** Si la liaison directe entre F et E disparaît, pensez-vous que M14 pourra encore communiquer avec M9 ? Formulez une hypothèse avant d'effectuer la manipulation.
 
