@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="../css/bordure.css">
+<link rel="stylesheet" href="../../css/bordure.css">
 
 # Module Internet — Simulation d'un réseau avec Filius
 
@@ -78,6 +78,7 @@ Pour modifier votre réseau, revenez toujours en mode conception. Pour tester un
 
 **Objectif :** apprendre à construire un réseau et vérifier que les machines peuvent communiquer.
 
+<div class="methode" markdown="1">
 ### Étape 1 — Placer et relier les équipements
 
 1. Lancez Filius et créez une nouvelle simulation.
@@ -85,6 +86,7 @@ Pour modifier votre réseau, revenez toujours en mode conception. Pour tester un
 3. Dans la liste des équipements, sélectionnez un ordinateur et placez-le dans la zone de travail. Répétez cette opération pour obtenir quatre ordinateurs.
 4. Ajoutez un switch au centre.
 5. Sélectionnez l'outil **Câble** (ou câble de connexion). Cliquez d'abord sur un ordinateur, puis sur le switch pour les relier. Recommencez pour les trois autres ordinateurs.
+<\div>
 
 ![Réseau local : quatre ordinateurs reliés à un switch](Images/01-reseau-local.png)
 
@@ -92,11 +94,12 @@ Pour modifier votre réseau, revenez toujours en mode conception. Pour tester un
 
 En restant en mode conception, cliquez sur le premier ordinateur pour afficher sa configuration (double-cliquez si nécessaire).
 
-- Dans le champ **Nom**, saisissez `M1`.
+<div class="methode" markdown="1">
 - Dans le champ **Adresse IP**, saisissez `192.168.1.1`.
 - Dans le champ **Masque**, vérifiez la valeur `255.255.255.0`.
 - Laissez le champ **Passerelle** vide.
-- Désactivez la configuration automatique par DHCP si elle est activée.
+- Désactivez : Adressage automatique par serveur DHCP (si elle est activée).
+- Activer : Utiliser l'adresse IP comme nom
 
 Configurez les autres machines à l'aide du tableau suivant. Renommez le switch « Switch A » depuis sa configuration.
 
@@ -106,6 +109,8 @@ Configurez les autres machines à l'aide du tableau suivant. Renommez le switch 
 | M2 | 192.168.1.2 | 255.255.255.0 | Vide |
 | M3 | 192.168.1.3 | 255.255.255.0 | Vide |
 | M4 | 192.168.1.4 | 255.255.255.0 | Vide |
+
+</div>
 
 *En cas de difficulté, consultez cette [capture de l'interface de configuration d'une machine](https://glassus.github.io/premiere_nsi/T3_Architecture_materielle/3.3_Architecture_reseau/data/f4.png). Les adresses de l'exemple sont différentes : utilisez celles de votre tableau.*
 
@@ -128,7 +133,6 @@ Pour effectuer des tests, vous devez installer le logiciel **Ligne de commande**
 
 Il sera nécessaire d'installer ce logiciel sur chaque ordinateur depuis lequel vous souhaitez lancer une commande. Les ordinateurs destinataires n'en ont pas besoin pour répondre au ping.
 
-</div>
 
 Sur M1, saisissez :
 
@@ -138,22 +142,26 @@ ipconfig
 
 Cette commande affiche la configuration réseau de la machine **sur laquelle elle est exécutée**.
 
+</div>
+
 **Q2.** Vérifiez que l'adresse affichée correspond à celle de M1 dans le tableau. Relevez l'adresse IPv4 et le masque affichés.
 
 ### Étape 4 — Vérifier que les machines communiquent
 
 La commande `ping` permet de vérifier si une machine répond à des requêtes envoyées par une autre machine.
 
+<div class="methode" markdown="1">
 Depuis **M1**, ouvrez la ligne de commande et tapez :
 
 ```text
 ping 192.168.1.4
 ```
 
+</div>
 L'adresse qui suit le mot `ping` est toujours celle de la machine **destinataire**. Ici, il s'agit de M4.
 
-<div class="methode" markdown="1">
 
+<div class="attention" markdown="1">
 **Interpréter le résultat d'un ping**
 
 Exemple simplifié d'un résultat réussi :
@@ -190,6 +198,7 @@ Enregistrez votre simulation sous le nom `mission1.fls`.
 
 Conservez le réseau de la mission précédente. Enregistrez-en une copie sous le nom `mission2.fls` et repassez en mode conception.
 
+<div class="methode" markdown="1">
 1. Ajoutez deux nouveaux ordinateurs, M5 et M6.
 2. Ajoutez un deuxième switch et nommez-le « Switch B ».
 3. Reliez M5 et M6 au switch B. Ne reliez pas encore les deux switches.
@@ -199,14 +208,19 @@ Conservez le réseau de la mission précédente. Enregistrez-en une copie sous l
 | :--- | :--- | :--- | :--- |
 | M5 | 192.168.2.1 | 255.255.255.0 | Vide |
 | M6 | 192.168.2.2 | 255.255.255.0 | Vide |
+</div>
+
 
 ![Deux réseaux locaux séparés, composés de quatre et de deux machines](Images/02-absent.png)
 
+
+<div class="methode" markdown="1">
 Passez en simulation. Installez la ligne de commande sur M5 et lancez depuis M5 :
 
 ```text
 ping 192.168.2.2
 ```
+</div>
 
 **Q4.** Le ping de M5 vers M6 fonctionne-t-il ? M1 et M6 appartiennent-elles au même réseau ? Justifiez en comparant leurs adresses IP.
 
@@ -216,6 +230,8 @@ Une première idée serait de relier directement les deux switches afin de faire
 
 **Q5.** À votre avis, suffira-t-il de relier ces deux switches pour que M1 communique avec M6 ? Formulez une hypothèse avant le test.
 
+
+<div class="methode" markdown="1">
 Repassez en mode conception. Sélectionnez l'outil câble puis cliquez sur le switch A et le switch B pour les relier.
 
 ![Les deux switches sont reliés par un câble, mais les adresses IP sont inchangées](Images/02-cable.png)
@@ -225,6 +241,7 @@ Passez en simulation et saisissez depuis **M1** :
 ```text
 ping 192.168.2.2
 ```
+</div>
 
 **Q6.** Le test confirme-t-il votre hypothèse ? Indiquez le message d'erreur ou le résultat observé.
 
@@ -232,6 +249,7 @@ ping 192.168.2.2
 
 Nous allons conserver exactement les mêmes câbles et modifier uniquement l'adresse IP de M6, pour observer l'influence de son adressage.
 
+<div class="methode" markdown="1">
 1. Revenez en mode conception.
 2. Dans la configuration de M6, remplacez `192.168.2.2` par `192.168.1.33`.
 3. Laissez le masque inchangé et la passerelle vide.
@@ -240,6 +258,7 @@ Nous allons conserver exactement les mêmes câbles et modifier uniquement l'adr
 ```text
 ping 192.168.1.33
 ```
+</div>
 
 **Q7.** Complétez le tableau suivant et expliquez pourquoi la communication fonctionne ou non dans chacune des deux situations.
 
@@ -264,6 +283,7 @@ Nous voulons désormais conserver deux réseaux distincts et les faire communiqu
 
 Pour faire communiquer nos deux réseaux, nous allons utiliser un équipement capable d'être connecté à chacun d'eux : un **routeur**.
 
+<div class="methode" markdown="1">
 En mode conception :
 
 1. Ajoutez un routeur entre les deux switches. Sélectionnez deux interfaces réseau lorsque Filius vous demande leur nombre. Si nécessaire, utilisez **Gérer les connexions** pour ajouter une interface.
@@ -271,6 +291,7 @@ En mode conception :
 3. Reliez le switch B à l'autre interface du routeur.
 
 Le routeur possède désormais une connexion à chaque réseau.
+</div>
 
 ![Le routeur relie les réseaux A et B et possède deux adresses IP](Images/02-router.png)
 
@@ -278,6 +299,8 @@ Le routeur possède désormais une connexion à chaque réseau.
 
 Ouvrez la configuration du routeur en mode conception. Deux onglets correspondent à ses deux interfaces réseau.
 
+
+<div class="methode" markdown="1">
 Vérifiez quelle interface est reliée à quel switch avant de modifier les adresses.
 
 | Interface reliée à… | Adresse IP de l'interface | Masque |
@@ -286,6 +309,8 @@ Vérifiez quelle interface est reliée à quel switch avant de modifier les adre
 | Switch B (réseau B) | 192.168.2.254 | 255.255.255.0 |
 
 Dans l'onglet **Général**, cochez la case **Routage automatique**. Laissez vide le champ « Passerelle » du routeur.
+
+</div>
 
 [Exemple de configuration du routeur dans Filius](https://glassus.github.io/premiere_nsi/T3_Architecture_materielle/3.3_Architecture_reseau/data/flsrouteur.png) — attention, les adresses de la capture ne sont pas celles de notre TP.
 
@@ -317,6 +342,8 @@ Dans notre simulation, la passerelle correspond à l'adresse IP de l'interface d
 
 ![Exemples de configuration des passerelles sur M1 et M6](Images/03-passerelles.png)
 
+
+<div class="methode" markdown="1">
 Repassez en mode conception et ouvrez successivement chaque ordinateur. Renseignez le champ **Passerelle** (ou « Gateway ») suivant les indications :
 
 | Ordinateurs | Réseau | Passerelle |
@@ -328,9 +355,13 @@ Repassez en mode conception et ouvrez successivement chaque ordinateur. Renseign
 
 Il faut configurer la passerelle du destinataire **également** : M6 doit pouvoir renvoyer sa réponse vers M1.
 
+</div>
+
 ### Étape 8 — Vérifier que la communication fonctionne
 
+<div class="methode" markdown="1">
 Repassez en mode simulation et refaites les deux commandes de l'étape 6 depuis M1. Complétez la colonne « Après » du tableau de la Q9.
+</div>div>
 
 **Q10.** Comparez les résultats avant et après la configuration des passerelles. Quel est le rôle de la passerelle dans la communication entre M1 et M6 ?
 
@@ -386,12 +417,14 @@ Enregistrez une copie de travail sous le nom `mission3.fls` avant toute modifica
 
 ### Étape 2 — Identifier le chemin utilisé
 
+<div class="methode" markdown="1">
 En mode simulation, ouvrez la ligne de commande de M14 (installez-la si nécessaire).
 
 - Envoyez un `ping` vers M9 pour vérifier que la communication fonctionne.
 - Effectuez ensuite un `traceroute` vers l'adresse IP de M9.
+</div>
 
-<div class="methode" markdown="1">
+<div class="rappel" markdown="1">
 
 **Comment interpréter un traceroute ?**
 
@@ -413,11 +446,14 @@ Avant de réaliser cette manipulation, observez le schéma de principe suivant. 
 
 **Q14.** Si la liaison directe entre F et E disparaît, pensez-vous que M14 pourra encore communiquer avec M9 ? Formulez une hypothèse avant d'effectuer la manipulation.
 
+
+<div class="methode" markdown="1">
 En mode conception :
 
 1. Repérez précisément le câble reliant les routeurs F et E.
 2. Supprimez uniquement cette liaison. Selon votre version de Filius, utilisez le menu contextuel du câble ou la fenêtre **Gérer les connexions** du routeur pour retirer la connexion concernée.
 3. Vérifiez visuellement que seuls les routeurs F et E ne sont plus directement reliés et que les autres câbles sont toujours présents.
+</div>
 
 <div class="attention" markdown="1">
 
@@ -427,6 +463,7 @@ En mode conception :
 
 ### Étape 4 — Observer les conséquences
 
+<div class="methode" markdown="1">
 Retournez en mode simulation. Depuis M14 :
 
 - effectuez de nouveau un `ping` vers M9 ;
@@ -434,6 +471,7 @@ Retournez en mode simulation. Depuis M14 :
 - lorsque le `ping` réussit, lancez à nouveau le `traceroute`.
 
 Les routeurs ont besoin d'un certain temps pour actualiser leurs informations de routage. Si le test échoue toujours, vérifiez que seule la liaison F–E a été supprimée et que le routage automatique est actif sur les routeurs.
+</div>
 
 **Q15.** Complétez le tableau avec les résultats de vos tests. Si aucun chemin n'est disponible après la panne, indiquez-le.
 
