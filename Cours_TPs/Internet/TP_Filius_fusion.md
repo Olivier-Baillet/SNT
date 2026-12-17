@@ -74,13 +74,13 @@ Pour modifier votre réseau, revenez toujours en mode conception. Pour tester un
 
 ---
 
-## Mission I — Construire un premier réseau local
+# Mission I — Construire un premier réseau local
 
 **Objectif :** apprendre à construire un réseau et vérifier que les machines peuvent communiquer.
 
-<div class="methode" markdown="1">
-### Étape 1 — Placer et relier les équipements
+## Étape 1 — Placer et relier les équipements
 
+<div class="methode" markdown="1">
 1. Lancez Filius et créez une nouvelle simulation.
 2. Sélectionnez le **mode conception** (marteau).
 3. Dans la liste des équipements, sélectionnez un ordinateur et placez-le dans la zone de travail. Répétez cette opération pour obtenir quatre ordinateurs.
@@ -90,7 +90,7 @@ Pour modifier votre réseau, revenez toujours en mode conception. Pour tester un
 
 ![Réseau local : quatre ordinateurs reliés à un switch](Images/01-reseau-local.png)
 
-### Étape 2 — Donner une adresse IP à chaque machine
+## Étape 2 — Donner une adresse IP à chaque machine
 
 En restant en mode conception, cliquez sur le premier ordinateur pour afficher sa configuration (double-cliquez si nécessaire).
 
@@ -116,7 +116,7 @@ Configurez les autres machines à l'aide du tableau suivant. Renommez le switch 
 
 **Q1.** Pourquoi M1 et M4 appartiennent-elles au même réseau ? Justifiez en comparant leurs adresses IP.
 
-### Étape 3 — Installer la ligne de commande et vérifier les adresses
+## Étape 3 — Installer la ligne de commande et vérifier les adresses
 
 Pour effectuer des tests, vous devez installer le logiciel **Ligne de commande** sur une machine simulée.
 
@@ -146,7 +146,7 @@ Cette commande affiche la configuration réseau de la machine **sur laquelle ell
 
 **Q2.** Vérifiez que l'adresse affichée correspond à celle de M1 dans le tableau. Relevez l'adresse IPv4 et le masque affichés.
 
-### Étape 4 — Vérifier que les machines communiquent
+## Étape 4 — Vérifier que les machines communiquent
 
 La commande `ping` permet de vérifier si une machine répond à des requêtes envoyées par une autre machine.
 
@@ -190,11 +190,11 @@ Enregistrez votre simulation sous le nom `mission1.fls`.
 
 ---
 
-## Mission II — Faire communiquer deux réseaux
+# Mission II — Faire communiquer deux réseaux
 
 **Objectif :** découvrir pourquoi un routeur et des passerelles sont nécessaires pour communiquer entre des réseaux différents.
 
-### Étape 1 — Ajouter un deuxième réseau local
+## Étape 1 — Ajouter un deuxième réseau local
 
 Conservez le réseau de la mission précédente. Enregistrez-en une copie sous le nom `mission2.fls` et repassez en mode conception.
 
@@ -224,7 +224,7 @@ ping 192.168.2.2
 
 **Q4.** Le ping de M5 vers M6 fonctionne-t-il ? M1 et M6 appartiennent-elles au même réseau ? Justifiez en comparant leurs adresses IP.
 
-### Étape 2 — Relier les deux switches par un simple câble
+## Étape 2 — Relier les deux switches par un simple câble
 
 Une première idée serait de relier directement les deux switches afin de faire communiquer tous les ordinateurs.
 
@@ -245,7 +245,7 @@ ping 192.168.2.2
 
 **Q6.** Le test confirme-t-il votre hypothèse ? Indiquez le message d'erreur ou le résultat observé.
 
-### Étape 3 — Modifier temporairement une adresse IP
+## Étape 3 — Modifier temporairement une adresse IP
 
 Nous allons conserver exactement les mêmes câbles et modifier uniquement l'adresse IP de M6, pour observer l'influence de son adressage.
 
@@ -279,7 +279,7 @@ Nous voulons désormais conserver deux réseaux distincts et les faire communiqu
 
 </div>
 
-### Étape 4 — Ajouter un routeur
+## Étape 4 — Ajouter un routeur
 
 Pour faire communiquer nos deux réseaux, nous allons utiliser un équipement capable d'être connecté à chacun d'eux : un **routeur**.
 
@@ -295,7 +295,7 @@ Le routeur possède désormais une connexion à chaque réseau.
 
 ![Le routeur relie les réseaux A et B et possède deux adresses IP](Images/02-router.png)
 
-### Étape 5 — Configurer les deux interfaces du routeur
+## Étape 5 — Configurer les deux interfaces du routeur
 
 Ouvrez la configuration du routeur en mode conception. Deux onglets correspondent à ses deux interfaces réseau.
 
@@ -316,7 +316,7 @@ Dans l'onglet **Général**, cochez la case **Routage automatique**. Laissez vid
 
 **Q8.** Pourquoi le routeur possède-t-il deux adresses IP, contrairement à chacun de nos ordinateurs ?
 
-### Étape 6 — Tester le réseau avant de renseigner les passerelles
+## Étape 6 — Tester le réseau avant de renseigner les passerelles
 
 Passez en simulation. Depuis M1, exécutez de nouveau :
 
@@ -334,7 +334,7 @@ Saisissez les commandes l'une après l'autre.
 | M1 vers M4 (même réseau) | … | … |
 | M1 vers M6 (réseaux différents) | … | … |
 
-### Étape 7 — Indiquer aux ordinateurs comment sortir de leur réseau
+## Étape 7 — Indiquer aux ordinateurs comment sortir de leur réseau
 
 Chaque ordinateur doit savoir à quel équipement s'adresser quand le destinataire ne se trouve pas dans son réseau local. Cet équipement est sa **passerelle par défaut**.
 
@@ -357,7 +357,7 @@ Il faut configurer la passerelle du destinataire **également** : M6 doit pouvoi
 
 </div>
 
-### Étape 8 — Vérifier que la communication fonctionne
+## Étape 8 — Vérifier que la communication fonctionne
 
 <div class="methode" markdown="1">
 Repassez en mode simulation et refaites les deux commandes de l'étape 6 depuis M1. Complétez la colonne « Après » du tableau de la Q9.
@@ -399,13 +399,13 @@ Vérifiez depuis M1 que M8 répond au ping. Conservez les réglages des deux pre
 
 ---
 
-## Mission III — Observer le trajet des paquets et simuler une panne
+# Mission III — Observer le trajet des paquets et simuler une panne
 
 **Objectif :** comprendre comment un réseau comportant plusieurs routeurs peut continuer à fonctionner malgré la perte d'une liaison.
 
 [Vidéo d'aide sur la commande traceroute](https://www.youtube.com/watch?v=xyK6ThdQeR0)
 
-### Étape 1 — Observer un réseau plus complexe
+## Étape 1 — Observer un réseau plus complexe
 
 Téléchargez puis ouvrez dans Filius le fichier [snt_sim_res.fls](https://cours-snt-informatique-lycee-snt-d06fddf61a3f63a0de27fba7d2d55c.forge.apps.education.fr/asset/snt_sim_res.fls).
 
@@ -415,7 +415,7 @@ Enregistrez une copie de travail sous le nom `mission3.fls` avant toute modifica
 
 **Q12.** Repérez les ordinateurs M14 et M9 et notez l'adresse IP de M9. En observant le réseau, pensez-vous qu'il existe plusieurs chemins possibles pour les relier ? Justifiez à l'aide du schéma.
 
-### Étape 2 — Identifier le chemin utilisé
+## Étape 2 — Identifier le chemin utilisé
 
 <div class="methode" markdown="1">
 En mode simulation, ouvrez la ligne de commande de M14 (installez-la si nécessaire).
@@ -436,7 +436,7 @@ Le switch n'apparaît pas dans ce trajet IP : il transmet les données au sein d
 
 **Q13.** À partir du résultat du `traceroute`, relevez les adresses IP affichées dans l'ordre et retrouvez le nom des routeurs concernés. Indiquez le chemin suivi sous cette forme : M14 → routeur … → routeur … → M9. Adaptez le nombre de routeurs à votre résultat.
 
-### Étape 3 — Simuler une panne réseau
+## Étape 3 — Simuler une panne réseau
 
 Nous allons interrompre la connexion entre deux routeurs : **F et E**.
 
@@ -461,7 +461,7 @@ En mode conception :
 
 </div>
 
-### Étape 4 — Observer les conséquences
+## Étape 4 — Observer les conséquences
 
 <div class="methode" markdown="1">
 Retournez en mode simulation. Depuis M14 :
@@ -495,7 +495,7 @@ Les routeurs ont besoin d'un certain temps pour actualiser leurs informations de
 
 ---
 
-## Bilan du TP
+# Bilan du TP
 
 **Q17.** Pour chacune des situations suivantes, indiquez quel équipement ou mécanisme permet la communication et expliquez votre choix en une phrase.
 
@@ -513,7 +513,7 @@ Les routeurs ont besoin d'un certain temps pour actualiser leurs informations de
 - [ ] utiliser `ipconfig`, `ping` et `traceroute` et interpréter leurs résultats ;
 - [ ] expliquer l'intérêt de disposer de plusieurs chemins dans un réseau comme Internet.
 
-## Lien avec la vie quotidienne
+# Lien avec la vie quotidienne
 
 Une box Internet combine notamment les fonctions d'un routeur, d'un switch et d'un point d'accès Wi-Fi. Le switch et le Wi-Fi permettent de relier les appareils du domicile ; le routeur permet de relier ce réseau à d'autres réseaux, dont Internet.
 
