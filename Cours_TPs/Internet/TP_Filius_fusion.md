@@ -2,15 +2,12 @@
 
 # Module Internet — Simulation d'un réseau avec Filius
 
-**SNT — Seconde | Durée indicative : 1 h 20 à 1 h 30 (hors prolongement facultatif)**
-
 Comment des ordinateurs peuvent-ils communiquer entre eux ? Suffit-il de les relier par un câble ? Que se passe-t-il lorsqu'une liaison entre deux routeurs tombe en panne ?
 
 Nous allons construire progressivement un réseau informatique à l'aide du simulateur de réseau **Filius**.
 
 - [Télécharger Filius](https://www.lernsoftware-filius.de/Herunterladen) (le logiciel existe en français).
 - [Accéder à Filius en ligne](https://mulotyannick.forge.apps.education.fr/filius-web/) si cette version est accessible depuis votre poste.
-- [Vidéo de prise en main](https://www.youtube.com/watch?v=nzuRSOwdF5I).
 
 <div class="rappel" markdown="1">
 
@@ -89,7 +86,7 @@ Pour modifier votre réseau, revenez toujours en mode conception. Pour tester un
 4. Ajoutez un switch au centre.
 5. Sélectionnez l'outil **Câble** (ou câble de connexion). Cliquez d'abord sur un ordinateur, puis sur le switch pour les relier. Recommencez pour les trois autres ordinateurs.
 
-![Réseau local : quatre ordinateurs reliés à un switch](images/filius/01-reseau-local.png)
+![Réseau local : quatre ordinateurs reliés à un switch](Images/01-reseau-local.png)
 
 ### Étape 2 — Donner une adresse IP à chaque machine
 
@@ -203,7 +200,7 @@ Conservez le réseau de la mission précédente. Enregistrez-en une copie sous l
 | M5 | 192.168.2.1 | 255.255.255.0 | Vide |
 | M6 | 192.168.2.2 | 255.255.255.0 | Vide |
 
-![Deux réseaux locaux séparés, composés de quatre et de deux machines](images/filius/02-absent.png)
+![Deux réseaux locaux séparés, composés de quatre et de deux machines](Images/02-absent.png)
 
 Passez en simulation. Installez la ligne de commande sur M5 et lancez depuis M5 :
 
@@ -221,7 +218,7 @@ Une première idée serait de relier directement les deux switches afin de faire
 
 Repassez en mode conception. Sélectionnez l'outil câble puis cliquez sur le switch A et le switch B pour les relier.
 
-![Les deux switches sont reliés par un câble, mais les adresses IP sont inchangées](images/filius/02-cable.png)
+![Les deux switches sont reliés par un câble, mais les adresses IP sont inchangées](Images/02-cable.png)
 
 Passez en simulation et saisissez depuis **M1** :
 
@@ -275,7 +272,7 @@ En mode conception :
 
 Le routeur possède désormais une connexion à chaque réseau.
 
-![Le routeur relie les réseaux A et B et possède deux adresses IP](images/filius/02-router.png)
+![Le routeur relie les réseaux A et B et possède deux adresses IP](Images/02-router.png)
 
 ### Étape 5 — Configurer les deux interfaces du routeur
 
@@ -318,7 +315,7 @@ Chaque ordinateur doit savoir à quel équipement s'adresser quand le destinatai
 
 Dans notre simulation, la passerelle correspond à l'adresse IP de l'interface du routeur située dans le même réseau que la machine.
 
-![Exemples de configuration des passerelles sur M1 et M6](images/filius/03-passerelles.png)
+![Exemples de configuration des passerelles sur M1 et M6](Images/03-passerelles.png)
 
 Repassez en mode conception et ouvrez successivement chaque ordinateur. Renseignez le champ **Passerelle** (ou « Gateway ») suivant les indications :
 
@@ -412,7 +409,7 @@ Nous allons interrompre la connexion entre deux routeurs : **F et E**.
 
 Avant de réaliser cette manipulation, observez le schéma de principe suivant. Il s'agit d'un exemple indépendant, et non du réseau que vous venez d'ouvrir.
 
-![Exemple de trajet alternatif entre les routeurs après la panne d'une liaison](images/filius/04-routage-panne.png)
+![Exemple de trajet alternatif entre les routeurs après la panne d'une liaison](Images/04-routage-panne.png)
 
 **Q14.** Si la liaison directe entre F et E disparaît, pensez-vous que M14 pourra encore communiquer avec M9 ? Formulez une hypothèse avant d'effectuer la manipulation.
 
