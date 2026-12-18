@@ -203,12 +203,13 @@ Conservez le réseau de la mission précédente. Enregistrez-en une copie sous l
 2. Ajoutez un deuxième switch et nommez-le « Switch B ».
 3. Reliez M5 et M6 au switch B. Ne reliez pas encore les deux switches.
 4. Configurez les deux machines comme indiqué ci-dessous.
+</div>
 
 | Machine | Adresse IP | Masque | Passerelle |
 | :--- | :--- | :--- | :--- |
 | M5 | 192.168.2.1 | 255.255.255.0 | Vide |
 | M6 | 192.168.2.2 | 255.255.255.0 | Vide |
-</div>
+
 
 
 ![Deux réseaux locaux séparés, composés de quatre et de deux machines](Images/02-absent.png)
