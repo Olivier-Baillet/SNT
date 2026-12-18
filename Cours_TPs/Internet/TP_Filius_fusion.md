@@ -131,9 +131,12 @@ Pour effectuer des tests, vous devez installer le logiciel **Ligne de commande**
 5. Ouvrez l'icône « Ligne de commande » qui apparaît sur le bureau.
 6. Saisissez la commande et appuyez sur Entrée.
 
+</div>
+
 Il sera nécessaire d'installer ce logiciel sur chaque ordinateur depuis lequel vous souhaitez lancer une commande. Les ordinateurs destinataires n'en ont pas besoin pour répondre au ping.
 
 
+<div class="methode" markdown="1">
 Sur M1, saisissez :
 
 ```text
