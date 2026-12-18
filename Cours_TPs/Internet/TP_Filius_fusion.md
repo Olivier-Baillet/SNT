@@ -438,4 +438,3 @@ Une box Internet combine notamment les fonctions d'un routeur, d'un switch et d'
 
 </details>
 
-*Ressources : TP « Architecture d’un réseau » fourni par l’enseignant (captures issues de [glassus.github.io](https://glassus.github.io/)). Les schémas locaux sont des illustrations pédagogiques originales. Le fichier et le schéma de la mission III proviennent de la ressource externe indiquée dans cette mission.*
