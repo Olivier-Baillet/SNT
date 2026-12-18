@@ -120,7 +120,7 @@ Configurez les autres machines à l'aide du tableau suivant. Renommez le switch 
 
 Pour effectuer des tests, vous devez installer le logiciel **Ligne de commande** sur une machine simulée.
 
-<div class="methode" markdown="1">
+<div class="rappel" markdown="1">
 
 **Installer la ligne de commande dans Filius**
 
