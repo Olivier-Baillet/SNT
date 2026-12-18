@@ -319,6 +319,7 @@ Dans l'onglet **Général**, cochez la case **Routage automatique**. Laissez vid
 
 ## Étape 6 — Tester le réseau avant de renseigner les passerelles
 
+<div class="methode" markdown="1">
 Passez en simulation. Depuis M1, exécutez de nouveau :
 
 ```text
@@ -327,8 +328,9 @@ ping 192.168.2.2
 ```
 
 Saisissez les commandes l'une après l'autre.
+</div>
 
-**Q9.** Complétez la colonne « Avant » du tableau ci-dessous. Le routeur suffit-il, à lui seul, à rendre possible la communication entre les deux réseaux ?
+**Q9.** Complétez la colonne « Avant » uniquement du tableau ci-dessous. Le routeur suffit-il, à lui seul, à rendre possible la communication entre les deux réseaux ?
 
 | Test | Avant : réussite / échec | Après : réussite / échec |
 | :--- | :--- | :--- |
@@ -362,16 +364,19 @@ Il faut configurer la passerelle du destinataire **également** : M6 doit pouvoi
 
 <div class="methode" markdown="1">
 Repassez en mode simulation et refaites les deux commandes de l'étape 6 depuis M1. Complétez la colonne « Après » du tableau de la Q9.
-</div>div>
+</div>
 
 **Q10.** Comparez les résultats avant et après la configuration des passerelles. Quel est le rôle de la passerelle dans la communication entre M1 et M6 ?
 
+
+<div class="methode" markdown="1">
 La commande `traceroute` permet de repérer les routeurs traversés pour atteindre la destination. Depuis M1, effectuez maintenant :
 
 ```text
 traceroute 192.168.2.2
 ```
 
+</div>
 **Q11.** À partir du résultat du traceroute, identifiez l'adresse du routeur traversé et celle de la machine de destination. En vous aidant de votre schéma, indiquez le trajet complet de M1 jusqu'à M6, en incluant les switches et le routeur.
 
 <div class="rappel" markdown="1">
